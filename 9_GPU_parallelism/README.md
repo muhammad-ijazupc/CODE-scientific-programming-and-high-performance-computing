@@ -51,5 +51,5 @@ The random seed is fixed at 42 to make the experiments reproducible.
 ## Files
 
 - `GPU_Parallelism_Homework.ipynb`: Complete experimental notebook.
-- `gpu_parallelism_homework.py: Python source code exported from the notebook.
+- `gpu_parallelism_homework.py`: Python source code exported from the notebook.
 - `CODE_Programming_9_GPU_parallelism.py`: Original course starter file.
